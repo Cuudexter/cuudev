@@ -11,7 +11,7 @@ All notable changes to Cuudex will be shown here.
 
 ## [1.4.31] - 2026-11-22
 
-### Addedo
+### Added
 - Tags for the final Zelda: Ocarina remake streams, throat cold zatsu, birthday catchup, Guessrs & Rocky Horror watchalong
 
 ## [1.4.30] - 2026-11-12
