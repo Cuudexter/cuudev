@@ -9,6 +9,11 @@ All notable changes to Cuudex will be shown here.
 - Add cookie info? I don't use any. Cake, on the other hand...
 - Fix Suggest page text in general
 
+## [1.4.32] - 2026-12-03
+
+### Added
+- Tags for pre-break zatsu
+
 ## [1.4.31] - 2026-11-22
 
 ### Added
